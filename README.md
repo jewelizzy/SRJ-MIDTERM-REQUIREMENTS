@@ -1,0 +1,2 @@
+# SRJ-MIDTERM-REQUIREMENTS
+Proposed idea
